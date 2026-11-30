@@ -1,165 +1,44 @@
-# 👋 Hi, I'm Nicollas Andreas
+# Hi, I'm Nicollas Andreas 👋
 
-### Software Developer · Computer Science Student · Data & Automation
+**Junior Systems Analyst** · Requirements, Business Processes & Systems Integration · SQL, Databases & REST APIs
+📍 Jaboticabal, SP, Brazil · 🇧🇷 PT / 🇺🇸 EN
 
-I'm a Computer Science student interested in building practical software, automating processes, and turning data into useful solutions.
+I bridge business and IT: I map how a process actually works, gather and document requirements, and integrate CRM, internal systems and databases so that data flows without rework. Development is one of my tools, not the goal in itself.
 
-I enjoy working across different parts of a project — from backend architecture and APIs to databases, interfaces, data analysis, and automation.
-
-Currently focused on **Software Development, Data, Automation, and AI-powered applications**.
-
----
-
-## 🚀 What I Work With
-
-```text
-Software Development
-├── Backend & APIs
-├── Web & Mobile Applications
-├── Database Design
-└── System Architecture
-
-Data & Automation
-├── Data Analysis
-├── Process Automation
-├── Data Visualization
-└── AI-powered Solutions
-```
+- ⚙️ Cut a manual process from **a full workday to ~3 minutes** by turning consortium business rules into a system that combines awarded consortium shares (*cartas de crédito contempladas*).
+- 🔗 Integrate **CRM (Bitrix24), internal systems and PostgreSQL** through REST APIs, webhooks, Make, Power Automate and n8n.
+- 🛡️ Work with **data quality, access control (RBAC), digital certificates (ICP-Brasil) and LGPD**.
+- 🏆 **2nd place overall at Hack Barão 2026** with BARGANHA.
+- 🎓 B.Sc. in Computer Science student at Centro Universitário Barão de Mauá.
 
 ---
 
-## 🛠️ Tech Stack
+## 🧭 What I do
 
-### Languages
+| Area | Skills |
+|---|---|
+| **Systems Analysis** | Requirements gathering & analysis, process mapping (AS-IS/TO-BE), business rules, use cases, UML, functional & technical documentation, UAT |
+| **Integration & Automation** | REST APIs, webhooks, Make, Power Automate, n8n, Python, CRM (Bitrix24) |
+| **Data** | SQL, PostgreSQL, MySQL, Supabase, data modeling, data quality & integrity, ETL, Power BI, Pandas |
+| **Security & Risk** | RBAC, ICP-Brasil PKI, information security, LGPD |
+| **Development** | Python (Flask, Django), TypeScript, C# (.NET), Java, PHP, React, Angular, Next.js, Node.js, Docker |
+| **Methods & Tools** | Scrum, Kanban, Jira, Git, Figma |
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat\&logo=python\&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat\&logo=typescript\&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat\&logo=javascript\&logoColor=black)
-![C#](https://img.shields.io/badge/C%23-512BD4?style=flat\&logo=csharp\&logoColor=white)
-![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat\&logo=cplusplus\&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat\&logo=openjdk\&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-336791?style=flat\&logo=postgresql\&logoColor=white)
+## 🔭 Featured projects
 
-### Backend & Frameworks
+| Project | What it shows | Stack |
+|---|---|---|
+| [**Consulta IBS/CBS**](https://github.com/NicollasAndreasmb/consulta-ibs-cbs-public) | Batch lookup of Simples Nacional companies from a CNPJ spreadsheet to support Brazil's tax reform compliance | TypeScript · Next.js · Excel |
+| [**L.U.M.E.**](https://github.com/NicollasAndreasmb/lume-public) | Management platform for ABA clinics, built with a partner clinic: interviews with 5 professionals, requirements and prototype validation, multi-clinic isolation with Row Level Security and role-based access | React · TypeScript · Vite · Supabase · PostgreSQL |
+| [**InsureFlow**](https://github.com/NicollasAndreasmb/insureflow) | Insurance brokerage management: policies, claims, installments, auth, audit log and automated tests | Laravel · Vue · PostgreSQL · Docker |
+| **BARGANHA** 🏆 | Platform that aggregates small restaurants' demand to negotiate with suppliers using AI — 2nd place, Hack Barão 2026 | Requirements · Figma · React · TypeScript |
+| [**Kiosk by F.I.R.M.A.**](https://github.com/NicollasAndreasmb/kioskbyfirma-public) | Self-service kiosk and management system for a Japanese restaurant, built from a real need observed at the client | Next.js · Node.js |
 
-![Django](https://img.shields.io/badge/Django-092E20?style=flat\&logo=django\&logoColor=white)
-![Flask](https://img.shields.io/badge/Flask-000000?style=flat\&logo=flask\&logoColor=white)
-![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=flat\&logo=laravel\&logoColor=white)
-![REST API](https://img.shields.io/badge/REST%20APIs-02569B?style=flat\&logoColor=white)
+## 📫 Let's connect
 
-### Frontend & Mobile
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/nicollas-andreas-marques-barros-131034263/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-nicollasdev.com.br-111111?style=flat)](https://nicollasdev.com.br)
+[![Email](https://img.shields.io/badge/Email-nicollasamb%40gmail.com-D14836?style=flat&logo=gmail&logoColor=white)](mailto:nicollasamb@gmail.com)
+[![Contact](https://img.shields.io/badge/Contact-contato%40nicollasdev.com.br-555555?style=flat&logo=maildotru&logoColor=white)](mailto:contato@nicollasdev.com.br)
 
-![React](https://img.shields.io/badge/React-20232A?style=flat\&logo=react\&logoColor=61DAFB)
-![React Native](https://img.shields.io/badge/React%20Native-20232A?style=flat\&logo=react\&logoColor=61DAFB)
-![Vue.js](https://img.shields.io/badge/Vue.js-4FC08D?style=flat\&logo=vuedotjs\&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat\&logo=html5\&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat\&logo=css3\&logoColor=white)
-
-### Data
-
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat\&logo=pandas\&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat\&logo=numpy\&logoColor=white)
-![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=flat\&logo=plotly\&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat\&logo=postgresql\&logoColor=white)
-
-### Tools & Infrastructure
-
-![Git](https://img.shields.io/badge/Git-F05032?style=flat\&logo=git\&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat\&logo=github\&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat\&logo=docker\&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat\&logo=linux\&logoColor=black)
-![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat\&logo=vite\&logoColor=white)
-
----
-
-## 🌱 Currently Learning
-
-* Data Engineering
-* Data Science
-* Artificial Intelligence
-* Software Architecture
-* Cloud technologies
-* Advanced backend development
-
----
-
-## 🔭 Featured Projects
-
-### 🛡️ InsureFlow
-
-**Insurance management system built to explore modern web application architecture.**
-
-A full-stack project focused on insurance policies, business rules, authentication, APIs, database integrity, automated testing, and containerized development.
-
-**Stack:** Laravel · PHP · Vue · PostgreSQL · Docker · REST API
-
----
-
-### 🧠 L.U.M.E.
-
-**Psychopedagogical management system for ABA clinics.**
-
-A real-world software project focused on managing clinic workflows, users, therapists, assessments, scheduling, and multi-tenant data.
-
-**Stack:** React Native · TypeScript · Supabase · PostgreSQL
-
----
-
-### 🤝 BARGANHA
-
-**A data-driven purchasing platform for small and medium-sized food-service businesses.**
-
-The project explores demand consolidation, supplier negotiation, purchasing intelligence, clustering, and decision support to improve purchasing processes.
-
-**Stack:** Python · PostgreSQL · Data Analysis · AI
-
----
-
-## 📊 Data & Analytics
-
-I'm particularly interested in using programming to transform raw data into something useful.
-
-Some of the tools I use for this include:
-
-* **Python**
-* **Pandas**
-* **NumPy**
-* **Matplotlib**
-* **SQL**
-* **PostgreSQL**
-
-I'm currently building more public projects focused specifically on **data analysis, data science, and engineering**.
-
----
-
-## 💡 Beyond Code
-
-I like understanding how technology interacts with people and organizations.
-
-I'm particularly interested in:
-
-* Software Engineering
-* Data & Artificial Intelligence
-* Automation
-* Psychology
-* Business & Insurance
-* System Design
-
-I believe good software is not just about writing code — it's about understanding the problem well enough to build the right solution.
-
----
-
-## 📫 Let's Connect
-
-<p align="left">
-  <a href="https://www.linkedin.com/" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-  </a>
-  <a href="https://nicollasdev.com.br/" target="_blank">
-    <img src="https://img.shields.io/badge/Portfolio-111111?style=flat&logo=googlechrome&logoColor=white" alt="Portfolio"/>
-  </a>
-</p>
-
----
-
-<sub>Building, learning, and turning ideas into software.</sub>
+> Open to **Systems Analyst, Process/Implementation Analyst and Integration Analyst** roles — on-site, hybrid or remote.
